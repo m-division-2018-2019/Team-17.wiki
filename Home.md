@@ -13,3 +13,14 @@ Welcome to the Team-17 wiki!
 
 ***
 kletech
+
+
+***
+
+**Welcome to the Team-17 wiki!**
+1. # ## ### # Student details# ## ###  *
+ NAME|USN|MENTOR|
+ |---|---|------|
+ |Tushar|01fe18bcs241|Jyoti Ma'am|
+***
+
