@@ -1,9 +1,16 @@
 # Solutions to our problem:
-1. Accelerometer based Gesture Control Robot
-2. Gesture Controlled Robotic Arm
-3. Gesture Controlled Lock
-4. Gesture Controlled Trainable Arduino Robot
-5. Control Computer using Hand Motion
+ 1. Accelerometer based Gesture Control Robot
+ ![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
+ 2. Gesture Controlled Robotic Arm
+ ![](http://www.digi.com/blog/wp-content/uploads/2014/07/wirelessrobotichand.jpg)
+ 3.Gesture Controlled Lock
+ ![](https://i.ytimg.com/vi/i7oHcb7c9ro/maxresdefault.jpg)
+ 4. Gesture Controlled Trainable Arduino Robot
+ ![](https://hackster.imgix.net/uploads/attachments/434348/giphy-downsized-large_(2)_fqwF4zNVPu.gif?
+***
+auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
+ 5. Control Computer using Hand Motion
+ ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7poLhKkZhcyJWQW_gcDrZwxQqDuivJu7GPbL-_xnu_OfbgZM)
 
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
@@ -11,7 +18,7 @@
 |2.|Genuino Uno|
 |3.|Triple Axis Accelerometer Breakout-ADXL335||In short, an accelerometer is a three-axis acceleration measuring device. The accelerometer used here is ADXL335 and it has 3 axis (X Y Z).Almost all smart phones now have accelerometers (even though we are not going to take it from a smart phone). You definitely played motion games in your mobile (e.g Temple run) where the character in the game moves left and right when you tilt your phone left and right respectively it is done by the accelerometer. There is  another sensor called Gyroscope found in smart phone which we don’t need now.|
 |4.|RF Module 434-MHz||We would be using a 433 MHz RF module to control our Linkit one from our arduino. I specifically prefer using this module because it is very cheap in price, has a good range, easily available in market, easy to use and connect. I searched for it on various online stores and found that the market was flooded with this RF module. There are many variety of the RF module of 433MHZ frequency. I have two types of module, first one has 8 pins in the receiver and the other one has 4 pins in the receiver(I am using the module which has four pin in it receiver) but both work exactly same. So don't get panic.The connections of this module are very simple and easy to understand. One module would be connected to your robot and other to your glove. We are using "RC switch" library to control our RF module. Adafruit also developed a library to control this module but I found that "RC switch" library was more easy to use and understand. The command of this library were not very much complicated. If there are two data pin in your module then sort them and connect anyone of them to the linkit one board. |
-|5.|HT12D|
+|5.|HT12D||It is commonly used for radio frequency (RF) applications. By using the paired HT12E encoder and HT12D decoder we can easily transmit and receive 12 bits of parallel data serially. HT12E simply converts 12 bit parallel data in to serial output which can be transmitted through a RF transmitter.|
 |6.|HT12E|
 |7.|Dual H-Bridge Motor Drivers L298|
 |8.|Prototyping PCB|
@@ -29,3 +36,4 @@
 **3. Motion-based Gesture Recognition:** The motions can be used to control a robot. This is generally done by incorporating an accelerometer to control the robot wirelessly. This can also be done using sensors. This method is beneficial over other methods in the sense that it can interact with machines naturally without being intruded by the factors that affects the mechanical devices [3]. One important development in this field is done by Sauvik Das et al in 2010,  where he designed a spying device yielding location and activities of the user without his/her knowledge [4].
 
 **4. Sixth Sense Technology:**  The Sixth sense technology begins in 1990 by Steve Mann who implemented a wearable computing device via neck-projector or head-mounted projector coupled with a camera. Later, following his idea, Pranav Mistry, a young research scientist at MIT at that time came up with new applications of this technology. Pranav Mistry came up with the name "Sixth  Sense  Technology”  and  has  since  been  named  Wear  Ur  World  (WUW).  This  technology applies  all of  the techniques mentioned above and designing applications that give an intuitive output with the connection of internet. 
+***
