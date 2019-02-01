@@ -4,7 +4,7 @@
 
 **1. Light-based Gesture Recognition:**  Light or illumination tracking and controlling robots with light sensors are being done in a lot of cases. Such robots are autonomous in nature. Generally, there are some light sensors associated with the robot. The sensors send some rays of light and track them as they gets absorbed in the surface or reflected back to it. According to this, the robot can be line-sensing robots where it is made to follow a black or a white path autonomously.  
 
-**2. Vision-based Gesture Recognition:** Several robots are designed to be controlled by vision-based  gestures. In such robots, there are, generally, some cameras as the sensor, which also acts as an interface to control the robot with some manipulators. The input gesture can be some patterns, movements of hands, color tracking, face recognition, finger tracking, or some templates. They are also used in ball tracking and  Robo-football games where the robots play the traditional game of football by tracking the movement of the  ball. Though it has paved a way for advanced robot operations, but  it is affected by factors such as illumination, foggy weather, background lights, etc. [2]
+**2. Vision-based Gesture Recognition:** Several robots are designed to be controlled by vision-based  gestures. In such robots, there are, generally, some cameras as the sensor, which also acts as an interface to control the robot with some manipulators. The input gesture can be some patterns, movements of hands, color tracking, face recognition, finger tracking, or some templates. They are also used in ball tracking and  Robo-football games where the robots play the traditional game of football by tracking the movement of the  ball. Though it has paved a way for advanced robot operations, but  it is affected by factors such as illumination, foggy weather, background lights, etc. 
 
 **3. Motion-based Gesture Recognition:** The motions can be used to control a robot. This is generally done by incorporating an accelerometer to control the robot wirelessly. This can also be done using sensors. This method is beneficial over other methods in the sense that it can interact with machines naturally without being intruded by the factors that affects the mechanical devices [3]. One important development in this field is done by Sauvik Das et al in 2010,  where he designed a spying device yielding location and activities of the user without his/her knowledge [4].
 
@@ -104,4 +104,3 @@
 
 [8]https://maker.pro/arduino/projects/hand-gesture-controlled-robotic-arm-arduino
 
-Image Source: https://www.google.com/imghp?hl=EN
