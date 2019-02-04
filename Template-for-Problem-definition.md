@@ -33,7 +33,67 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |11.| 
 
 
+## **1.1 Identify Client's objectives**
+
+**Step 1: Prepare a list of design objectives**
+
+|**SR.NO**|**OBJECTIVES**|
+|---------|--------------|
+|1.| |
+|2.| |
+|3.| |
+|4.| |
+|5.| |
+
+##**Prioritize the identified design objectives**
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC).
+
+|**OBJECTIVES**|    |     |     |     |     |SCORE|
+|--------------|----|-----|-----|-----|-----|-----|
+| |  | | | | |  |
+| |  | | | | |  |
+| |  | | | | |  |
+| |  | | | | |  |
+| |  | | | | |  |
+
+Rank the objectives in order of decreasing value of the importance and the list is:
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+_Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows_
+
+
+***
 
 
 
 
+
+
+_Problem definition version 1.1_
+
+## **Identify constraints:**
+
+1.
+
+2.
+
+3.
+
+***
+
+
+_Problem definition version 1.2_
+
+***
+
+_Problem definition version 1.3_
