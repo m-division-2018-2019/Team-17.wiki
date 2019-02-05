@@ -57,20 +57,20 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Size|0|*|0|0|0|0|0|
 |Remote operation|1|1|*|1|1|4|
 |Stability|0|1|0|*|1|2|
-|Responsive|0|1|0|0|*|1
+|Responsive|0|1|0|0|*|1|
 
 
 Rank the objectives in order of decreasing value of the importance and the list is:
 
-1.
+1.Remote operation
 
-2.
+2.Picking and Placing
 
-3.
+3.Stability
 
-4.
+4.Responsive
 
-5.
+5.Size
 
 _Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows_
 
