@@ -1,0 +1,102 @@
+# **PROBLEM DEFINITION**
+
+**Designers:**
+
+1.Shivani Nazare
+
+2.Keerti Yadgir 
+
+3.Tushar Gupta
+
+4.Rahul Chougule
+
+**Clients:** Ms.Jyoti 
+
+**Users:** Industries
+
+# **Need statement:**
+
+Gesture based robot is slowly gaining its momentum in industrial application. A science museum is interested in showcasing this new trend.
+
+|**SR.NO**|**QUESTIONS**|**ANSWERS**|    |
+|---------|-------------|-----------|----|
+|1.|How will the gesture controlled robot be helpful?|Gestured Bots can be used in picking and placing the objects.|Objective|   
+|2.|What can be the size of the bot?|The size of the bot should be compact.|Objective|    
+|3.|How should the gesture based machine work?|It should work based on gestures made by the user remotely.|Objective|  
+|4.|How must be the appearance of the bot?|Should be stable, structurally strong.|Objective| 
+|5.|Where should the bot be used?|It can be used in homes by physically impaired persons.|Objective| 
+|6.|How responsive should the bot be?|The bot should respond to the gestures as quickly as possible.|Objective|
+|7.|What is the minimum weight of the objects the bot will be able to pick?|It should be able to pick 20-25 gms.|Constraint| 
+|8.|How many objects can it pick in a minute?|3-4 objects per minute.|Constraint|
+|9.|What should be the approximate cost of the bot?|Approximately 4000/- to 6000/-|Constraint|
+|10.|What can be the approximate weight of the bot?|Less than 5kg|Constraint|
+|11.|Upto what range will the bot be able to sense the gestures?|Upto 
+|12.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
+|13.|How will the bot be operated?|Remotely by hand gestures.|Function|
+
+
+## **1.1 Identify Client's objectives**
+
+**Step 1: Prepare a list of design objectives**
+
+|**SR.NO**|**OBJECTIVES**|
+|---------|--------------|
+|1.|Picking and Placing|
+|2.|Size|
+|3.|Remote operation|
+|4.|Stability|
+|5.|Responsive|
+
+##**Prioritize the identified design objectives**
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC).
+
+|**OBJECTIVES**|Picking and Placing|Size|Remote operation|Stability|Responsive|SCORE|
+|--------------|----|-----|-----|-----|-----|-----|
+|Picking and Placing|*|1|0|1|1|3|
+|Size|0|*|0|0|0|0|0|
+|Remote operation|1|1|*|1|1|4|
+|Stability|0|1|0|*|1|2|
+|Responsive|0|1|0|0|*|1
+
+
+Rank the objectives in order of decreasing value of the importance and the list is:
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+_Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows_
+
+
+***
+
+
+
+
+
+
+_Problem definition version 1.1_
+
+## **Identify constraints:**
+
+1.
+
+2.
+
+3.
+
+***
+
+
+_Problem definition version 1.2_
+
+***
+
+_Problem definition version 1.3_
