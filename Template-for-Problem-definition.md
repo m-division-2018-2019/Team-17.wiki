@@ -29,7 +29,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |7.|What is the minimum weight of the objects the bot will be able to pick?|It should be able to pick 20-25 gms.|Constraint| 
 |8.|How many objects can it pick in a minute?|3-4 objects per minute.|Constraint|
 |9.|What should be the approximate cost of the bot?|Approximately 4000/- to 6000/-|Constraint|
-|10.|How will the bot be operated?| | |
+|10.|How will the bot be operated?|By a mobile application|Function|
 |11.| 
 
 
