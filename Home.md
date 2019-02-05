@@ -74,7 +74,7 @@
 |6.|2x 18650 Li-ion Batteries|| When the battery is charging up, the lithium-cobalt oxide, positive electrode gives up some of its lithium ions, which move through the electrolyte to the negative, graphite electrode and remain there. The battery takes in and stores energy during this process.|https://batteryuniversity.com/learn/archive/is_lithium_ion_the_ideal_battery|
 |7.||2x 18650 Battery Holder|
 
-5. Control Computer using Hand Motion
+5. Control Computer using Hand Motion.
 
  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7poLhKkZhcyJWQW_gcDrZwxQqDuivJu7GPbL-_xnu_OfbgZM)
 
