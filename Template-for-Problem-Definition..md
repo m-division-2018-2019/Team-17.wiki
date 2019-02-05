@@ -30,7 +30,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |8.|How many objects can it pick in a minute?|3-4 objects per minute.|Constraint|
 |9.|What should be the approximate cost of the bot?|Approximately 4000/- to 6000/-|Constraint|
 |10.|What can be the approximate weight of the bot?|Less than 5kg|Constraint|
-|11.|Upto what range will the bot be able to sense the gestures?|Upto 
+|11.|Upto what range will the bot be able to sense the gestures?|It should sense gestures upto 1-2 meters.|constraint|
 |12.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
 |13.|How will the bot be operated?|Remotely by hand gestures.|Function|
 
@@ -72,7 +72,18 @@ Rank the objectives in order of decreasing value of the importance and the list 
 
 5.Size
 
+ 
+***
+
+
+
 _Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows_
+
+**_Problem definition version 1.1_**
+
+
+***
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be of compact size.
 
 
 ***
@@ -80,9 +91,6 @@ _Based on the information gathered through interaction with client, initial surv
 
 
 
-
-
-_Problem definition version 1.1_
 
 ## **Identify constraints:**
 
@@ -95,8 +103,8 @@ _Problem definition version 1.1_
 ***
 
 
-_Problem definition version 1.2_
+**_Problem definition version 1.2_**
 
 ***
 
-_Problem definition version 1.3_
+**_Problem definition version 1.3_**
