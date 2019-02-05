@@ -23,14 +23,16 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |1.|How will the gesture controlled robot be helpful?|Gestured Bots can be used in picking and placing the objects.|Objective|   
 |2.|What can be the size of the bot?|The size of the bot should be compact however it may differ as per the usage.|Objective|    
 |3.|How should the gesture based machine work?|It should work based on gestures made by the user remotely.|Objective|  
-|4.|How must be the appearance of the bot?|Authentic and handy.|Objective| 
-|5.|Where should the bot be used?|It can be used in industries.|Objective| 
-|6.|What can be the approximate weight of the bot?|Less than 5kg|Constraint|
+|4.|How must be the appearance of the bot?|Should be stable, structurally strong.|Objective| 
+|5.|Where should the bot be used?|It can be used in homes and by physically impaired persons.|Objective| 
+|6.|How responsive should the bot be?|The bot should respond to the gestures as quickly as possible.|Objective|
 |7.|What is the minimum weight of the objects the bot will be able to pick?|It should be able to pick 20-25 gms.|Constraint| 
 |8.|How many objects can it pick in a minute?|3-4 objects per minute.|Constraint|
 |9.|What should be the approximate cost of the bot?|Approximately 4000/- to 6000/-|Constraint|
-|10.|How will the bot be operated?|Remotely by hand gestures.|Function|
-|11.| 
+|10.|What can be the approximate weight of the bot?|Less than 5kg|Constraint|
+|11.|How will the bot be operated?|Remotely by hand gestures.|Function|
+|12.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
+|13.| 
 
 
 ## **1.1 Identify Client's objectives**
