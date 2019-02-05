@@ -27,12 +27,12 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |5.|Where should the bot be used?|It can be used in homes by physically impaired persons.|Objective| 
 |6.|How responsive should the bot be?|The bot should respond to the gestures as quickly as possible.|Objective|
 |7.|What is the minimum weight of the objects the bot will be able to pick?|It should be able to pick 20-25 gms.|Constraint| 
-|8.|How many objects can it pick in a minute?|3-4 objects per minute.|Constraint|
-|9.|What should be the approximate cost of the bot?|Approximately 4000/- to 6000/-|Constraint|
-|10.|What can be the approximate weight of the bot?|Less than 5kg|Constraint|
+|8.|How many objects can it pick in a minute?|It should able to pick 3-4 objects per minute.|Constraint|
+|9.|What should be the approximate cost of the bot?|The cost should be approximately 4000/- to 6000/-|Constraint|
+|10.|What can be the approximate weight of the bot?|The weight should be less than 5kg|Constraint|
 |11.|Upto what range will the bot be able to sense the gestures?|It should sense gestures upto 1-2 meters.|constraint|
 |12.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
-|13.|How will the bot be operated?|Remotely by hand gestures.|Function|
+|13.|How will the bot be operated?|The user should be able to operate remotely by hand gestures.|Function|
 
 
 ## **1.1 Identify Client's objectives**
@@ -94,11 +94,16 @@ To design a bot controlled remotely by gestures which can pick and place the obj
 
 ## **Identify constraints:**
 
-1.
+1.It should be able to pick 20-25 gms.
 
-2.
+2.It should able to pick 3-4 objects per minute.
 
-3.
+3.The cost should be approximately 4000/- to 6000/-.
+
+4.The weight should be less than 5kg.
+
+5.It should sense gestures upto 1-2 meters.
+
 
 ***
 
@@ -107,4 +112,26 @@ To design a bot controlled remotely by gestures which can pick and place the obj
 
 ***
 
+
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be of compact size. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees. 
+
+
+***
+
+## **Establish Functions:**
+
+1.It should give an indication when there is no object around.
+
+2.The user should be able to operate it remotely by hand gestures.
+
+
+
+***
+
 **_Problem definition version 1.3_**
+
+
+***
+
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be of compact size. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees. The user should able to operate it by making hand gestures. It should give an indication when there is no object around.
+
