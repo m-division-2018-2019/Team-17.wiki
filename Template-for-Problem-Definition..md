@@ -47,7 +47,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |4.|Stability|
 |5.|Responsive|
 
-##**Prioritize the identified design objectives**
+## Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC).
 
