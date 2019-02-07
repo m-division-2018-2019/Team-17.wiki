@@ -35,6 +35,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |13.|How will the bot be operated?|The user should be able to operate remotely by hand gestures.|Function|
 
 
+
 ## **1.1 Identify Client's objectives**
 
 **Step 1: Prepare a list of design objectives**
