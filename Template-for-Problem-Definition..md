@@ -31,10 +31,11 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |9.|What should be the approximate cost of the bot?|The cost should be approximately 4000/- to 6000/-|Constraint|
 |10.|What can be the approximate weight of the bot?|The weight should be less than 5kg|Constraint|
 |11.|Upto what range will the bot be able to sense the gestures?|It should sense gestures upto 1-2 meters.|constraint|
-|12.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
-|13.|How will the bot be operated?|The user should be able to operate remotely by hand gestures.|Function|
-
-
+|12.|Do we have a deadline to deliver the bot?|Yes, we need the bot delivered by 4th May,2019.|Constraint|
+|13.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
+|14.|How will the bot be operated?|The user should be able to operate remotely by hand gestures.|Function|
+|15.|How freely should the bot be able to move?|It should be able to function like a human arm.|Function|
+|16.|
 
 ## **1.1 Identify Client's objectives**
 
