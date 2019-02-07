@@ -113,7 +113,7 @@ To design a bot controlled remotely by gestures which can pick and place the obj
 ***
 
 
-To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breath and there is no constraints on the height. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees. 
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breath and there is no constraint on the height. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees. 
 
 
 ***
