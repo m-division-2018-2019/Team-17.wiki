@@ -21,7 +21,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |**SR.NO**|**QUESTIONS**|**ANSWERS**|    |
 |---------|-------------|-----------|----|
 |1.|How will the gesture controlled robot be helpful?|Gestured Bots can be used in picking and placing the objects.|Objective|   
-|2.|What can be the size of the bot?|The size of the bot should be compact.|Objective|    
+|2.|What can be the size of the bot?|There is no constraint on the height but we can provide 1ft*1ft in length and breadth.|Objective|    
 |3.|How should the gesture based machine work?|It should work based on gestures made by the user remotely.|Objective|  
 |4.|How must be the appearance of the bot?|Should be stable, structurally strong.|Objective| 
 |5.|Where should the bot be used?|It can be used in homes by physically impaired persons.|Objective| 
