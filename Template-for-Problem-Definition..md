@@ -24,7 +24,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |2.|What can be the size of the bot?|There is no constraint on the height but we can provide 1ft*1ft in length and breadth.|Objective|    
 |3.|How should the gesture based machine work?|It should work based on gestures made by the user remotely.|Objective|  
 |4.|How must be the appearance of the bot?|Should be stable, structurally strong.|Objective| 
-|5.|Where should the bot be used?|It can be used in homes by physically impaired persons.|Objective| 
+|5.|Where should the bot be used?|It can be used in homes by physically impaired persons and also in small scale industries.|Objective| 
 |6.|How responsive should the bot be?|The bot should respond to the gestures as quickly as possible.|Objective|
 |7.|What is the minimum weight of the objects the bot will be able to pick?|It should be able to pick 20-25 gms.|Constraint| 
 |8.|How many objects can it pick in a minute?|It should able to pick 3-4 objects per minute.|Constraint|
@@ -35,7 +35,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |13.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
 |14.|How will the bot be operated?|The user should be able to operate remotely by hand gestures.|Function|
 |15.|How freely should the bot be able to move?|It should be able to function like a human arm.|Function|
-|16.|
+|16.|Should the bot sense any obstacle around?|Yes, it should sense the obstacles around it|Function|
 
 ## **1.1 Identify Client's objectives**
 
