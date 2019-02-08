@@ -95,30 +95,30 @@ fig[5]
 ***
 ### **References**
 
-[1]https://www.researchgate.net/publication/304624684_Gesture_Controlled_Robot_using_Arduino_and_Android
+[1] https://www.researchgate.net/publication/304624684_Gesture_Controlled_Robot_using_Arduino_and_Android
 
-[2]http://engineerlabs.weebly.com/blog/gesture-controlled-trainable-arduino-robot-arm-via-bluetooth
+[2] http://engineerlabs.weebly.com/blog/gesture-controlled-trainable-arduino-robot-arm-via-bluetooth
 
-[3]https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm
+[3] https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm
 
-[4]https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all
+[4] https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all
 
-[5]https://www.hackster.io/smart-tech/amazing-control-computer-using-hand-motion-and-arduino-d933f1#
+[5] https://www.hackster.io/smart-tech/amazing-control-computer-using-hand-motion-and-arduino-d933f1#
 
-[6]https://create.arduino.cc/projecthub/KureBasRobotics
+[6] https://create.arduino.cc/projecthub/KureBasRobotics
 
-[7]https://store.arduino.cc/usa/arduino-uno-rev3
+[7] https://store.arduino.cc/usa/arduino-uno-rev3
 
-[8]https://maker.pro/arduino/projects/hand-gesture-controlled-robotic-arm-arduino
+[8] https://maker.pro/arduino/projects/hand-gesture-controlled-robotic-arm-arduino
 
 Image Sources:
 
-[1]:https://www.youtube.com/watch?v=rejZmqRrKMc
+[1] :https://www.youtube.com/watch?v=rejZmqRrKMc
 
-[2]:https://www.instructables.com/id/DIY-Robotic-Hand-Controlled-by-a-Glove-and-Arduino/
+[2] :https://www.instructables.com/id/DIY-Robotic-Hand-Controlled-by-a-Glove-and-Arduino/
 
-[3]:https://www.youtube.com/watch?v=i7oHcb7c9ro
+[3] :https://www.youtube.com/watch?v=i7oHcb7c9ro
 
-[4]:https://www.youtube.com/watch?v=ebx1oecOEl4
+[4] :https://www.youtube.com/watch?v=ebx1oecOEl4
 
-[5]:https://circuitdigest.com/microcontroller-projects/control-your-computer-with-hand-gestures
+[5] :https://circuitdigest.com/microcontroller-projects/control-your-computer-with-hand-gestures
