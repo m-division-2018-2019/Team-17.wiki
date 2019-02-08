@@ -21,7 +21,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |**SR.NO**|**QUESTIONS**|**ANSWERS**|    |
 |---------|-------------|-----------|----|
 |1.|How will the gesture controlled robot be helpful?|Gestured Bots can be used in picking and placing the objects.|Objective|   
-|2.|What can be the size of the bot?|There is no constraint on the height but we can provide 1ft*1ft in length and breadth.|Objective & Constraint|    
+|2.|What can be the size of the bot?|The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately.|Objective & Constraint|    
 |3.|How should the gesture based machine work?|It should work based on gestures made by the user remotely.|Objective|  
 |4.|How must be the appearance of the bot?|Should be stable, structurally strong.|Objective| 
 |5.|Where should the bot be used?|It is to be used in  small scale industries.|Objective| 
@@ -85,7 +85,7 @@ _Based on the information gathered through interaction with client, initial surv
 
 
 ***
-To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breath and there is no constraint on the height.
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately.
 
 ***
 
@@ -115,7 +115,7 @@ To design a bot controlled remotely by gestures which can pick and place the obj
 ***
 
 
-To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breath and there is no constraint on the height. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees. It should be ready by 4th May,2019.
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible.The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees. It should be ready by 4th May,2019.
 
 
 ***
@@ -139,5 +139,5 @@ To design a bot controlled remotely by gestures which can pick and place the obj
 
 ***
 
-To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breath and there is no constraint on the height. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees.It should be ready by 4th May,2019. The user should able to operate it by making hand gestures and should work like a human arm. It should give an indication when there is no object around and should sense if there's any obstacle around.The bot should be able to record a gesture made by the user once and then run it repeatedly without the user having to make the same gesture again.
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible.The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees.It should be ready by 4th May,2019. The user should able to operate it by making hand gestures and should work like a human arm. It should give an indication when there is no object around and should sense if there's any obstacle around.The bot should be able to record a gesture made by the user once and then run it repeatedly without the user having to make the same gesture again.
 
