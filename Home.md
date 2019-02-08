@@ -112,8 +112,13 @@ fig[5]
 [8]https://maker.pro/arduino/projects/hand-gesture-controlled-robotic-arm-arduino
 
 Image Sources:
+
 [1]:https://www.youtube.com/watch?v=rejZmqRrKMc
+
 [2]:https://www.instructables.com/id/DIY-Robotic-Hand-Controlled-by-a-Glove-and-Arduino/
+
 [3]:https://www.youtube.com/watch?v=i7oHcb7c9ro
+
 [4]:https://www.youtube.com/watch?v=ebx1oecOEl4
+
 [5]:https://circuitdigest.com/microcontroller-projects/control-your-computer-with-hand-gestures
