@@ -51,19 +51,19 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |2.|Compact Size|
 |3.|Remote operation|
 |4.|Stability|
-|5.|Responsive|
+|5.|Quick Reaction|
 
 ## Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC).
 
-|**OBJECTIVES**|Picking and Placing|Compact Size|Remote operation|Stability|Responsive|SCORE|
+|**OBJECTIVES**|Picking and Placing|Compact Size|Remote operation|Stability|Quick Reaction|SCORE|
 |--------------|----|-----|-----|-----|-----|-----|
 |Picking and Placing|*|1|0|1|1|3|
 |Compact Size|0|*|0|0|0|0|0|
 |Remote operation|1|1|*|1|1|4|
 |Stability|0|1|0|*|1|2|
-|Responsive|0|1|0|0|*|1|
+|Quick Reaction|0|1|0|0|*|1|
 
 
 Rank the objectives in order of decreasing value of the importance and the list is:
