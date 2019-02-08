@@ -85,8 +85,7 @@ _Based on the information gathered through interaction with client, initial surv
 
 
 ***
-To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be of compact size.
-
+To design a bot controlled remotely by gestures which can pick and place the objects. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breath and there is no constraint on the height.
 
 ***
 
