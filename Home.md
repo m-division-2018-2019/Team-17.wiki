@@ -76,7 +76,7 @@
 
 5. Control Computer using Hand Motion.
 
- ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7poLhKkZhcyJWQW_gcDrZwxQqDuivJu7GPbL-_xnu_OfbgZM)
+ ![](https://circuitdigest.com/sites/default/files/projectimage_mic/Control-your-Computer-with-Hand-Gestures-using-Arduino.jpg)
 
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
