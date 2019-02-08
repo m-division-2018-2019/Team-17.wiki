@@ -111,6 +111,8 @@ fig[5]
 
 [8] https://maker.pro/arduino/projects/hand-gesture-controlled-robotic-arm-arduino
 
+[9] https://www.youtube.com/watch?v=0XXRPXGIoIs
+
 Image Sources:
 
 [1] :https://www.youtube.com/watch?v=rejZmqRrKMc
