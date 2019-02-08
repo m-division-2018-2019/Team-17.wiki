@@ -14,6 +14,7 @@
  1. Accelerometer based Gesture Control Robot
 
  ![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)
+fig[1]
 
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
@@ -28,9 +29,10 @@
 |9.||DC Motor(Generic)|First we will start with the power supply circuit. We need two power supply circuits: one for the transmitter and one for receiver. The receiver circuit needs to powered using 12V supply (since I am using a 12V motor) and the transmitter circuit can be powered using 9V battery.|https://www.magneticinnovations.com/dc-motor-how-it-works/|
 
  
-2. Gesture Controlled Robotic Arm
+2. Gesture Controlled Robotic Hand
 
- ![](http://www.digi.com/blog/wp-content/uploads/2014/07/wirelessrobotichand.jpg)
+ ![](https://cdn.instructables.com/F3V/K8VE/HLZRRTQF/F3VK8VEHLZRRTQF.LARGE.jpg)
+fig[2]
 
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
@@ -50,6 +52,7 @@
 3.Gesture Controlled Lock
 
  ![](https://i.ytimg.com/vi/i7oHcb7c9ro/maxresdefault.jpg)
+fig[3]
 
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
@@ -63,6 +66,7 @@
 4. Gesture Controlled Trainable Arduino Robot
 
  ![](https://hackster.imgix.net/uploads/attachments/434348/giphy-downsized-large_(2)_fqwF4zNVPu.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
+fig[4]
 
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
@@ -76,7 +80,10 @@
 
 5. Control Computer using Hand Motion.
 
+
  ![](https://circuitdigest.com/sites/default/files/projectimage_mic/Control-your-Computer-with-Hand-Gestures-using-Arduino.jpg)
+
+fig[5]
 
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
@@ -104,3 +111,9 @@
 
 [8]https://maker.pro/arduino/projects/hand-gesture-controlled-robotic-arm-arduino
 
+Image Sources:
+[1]:https://www.youtube.com/watch?v=rejZmqRrKMc
+[2]:https://www.instructables.com/id/DIY-Robotic-Hand-Controlled-by-a-Glove-and-Arduino/
+[3]:https://www.youtube.com/watch?v=i7oHcb7c9ro
+[4]:https://www.youtube.com/watch?v=ebx1oecOEl4
+[5]:https://circuitdigest.com/microcontroller-projects/control-your-computer-with-hand-gestures
