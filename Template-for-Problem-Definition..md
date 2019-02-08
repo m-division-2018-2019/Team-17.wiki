@@ -48,7 +48,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |**SR.NO**|**OBJECTIVES**|
 |---------|--------------|
 |1.|Picking and Placing|
-|2.|Size|
+|2.|Compact Size|
 |3.|Remote operation|
 |4.|Stability|
 |5.|Responsive|
@@ -57,10 +57,10 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC).
 
-|**OBJECTIVES**|Picking and Placing|Size|Remote operation|Stability|Responsive|SCORE|
+|**OBJECTIVES**|Picking and Placing|Compact Size|Remote operation|Stability|Responsive|SCORE|
 |--------------|----|-----|-----|-----|-----|-----|
 |Picking and Placing|*|1|0|1|1|3|
-|Size|0|*|0|0|0|0|0|
+|Compact Size|0|*|0|0|0|0|0|
 |Remote operation|1|1|*|1|1|4|
 |Stability|0|1|0|*|1|2|
 |Responsive|0|1|0|0|*|1|
