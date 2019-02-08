@@ -68,6 +68,8 @@ fig[3]
  ![](https://hackster.imgix.net/uploads/attachments/434348/giphy-downsized-large_(2)_fqwF4zNVPu.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
 fig[4]
 
+![](https://cdn.apk-cloud.com/detail/screenshot/VZYEov3xRQyTLgoQ7lyfp75v6cLevprtCg0H3YuKIqDKnj5eb1blR07V2sB8FupV-A=h900.png)
+
 |Sl. No.|Electronic Parts Used|Mechanical Parts Used|Working Principle Identified|Links|
 |-------|---------------------|---------------------|----------------------------|-----|
 |1.||6 DOF Robotic Arm Set| A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each joint (some larger arms use hydraulics or pneumatics).|https://en.wikipedia.org/wiki/Six_degrees_of_freedom|
