@@ -35,7 +35,7 @@ Gesture based robot is slowly gaining its momentum in industrial application. A 
 |13.|How will the bot respond when there are no objects ahead?|It should give an indication that there is no object around.|Function|
 |14.|How will the bot be operated?|The user should be able to operate remotely by hand gestures.|Function|
 |15.|How freely should the bot be able to move?|It should be able to function like a human arm.|Function|
-|16.|Should the bot sense any obstacle around?|Yes, it should sense the obstacles around it|Function|
+|16.|Should the bot sense any obstacle around?|Yes, it should sense the obstacles around it.|Function|
 |17.|Should the bot have any other specific functions?|The bot should be able to record a gesture made by the user once and then run it repeatedly without the user having to make the same gesture again.|Function|
 ## **1.1 Identify Client's objectives**
 
@@ -106,6 +106,7 @@ To design a bot controlled remotely by gestures which can pick and place the obj
 
 5.It should sense gestures upto 1-2 meters.
 
+6.Yes, we need the bot delivered by 4th May,2019.
 
 ***
 
@@ -126,7 +127,11 @@ To design a bot controlled remotely by gestures which can pick and place the obj
 
 2.The user should be able to operate it remotely by hand gestures.
 
+3.The bot should be able to record a gesture made by the user once and then run it repeatedly without the user having to make the same gesture again.
 
+4.Yes, it should sense the obstacles around it.
+
+5.It should be able to function like a human arm.
 
 ***
 
