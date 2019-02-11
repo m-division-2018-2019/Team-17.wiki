@@ -26,13 +26,20 @@
 
 **Task 2.3:** List the functions of the system: 
 
-1.
+1. Pick and place blocks one on top of another to build a tower.
+
   Sub-functions: 
-2.
+
+2. It should give an indication when there is no object around and should sense if there's any obstacle around.
+
   Sub-functions:
-3.
+
+3.The bot should provide the user with the function of controlling the size of the clamp such that he can stop the contraction and expansion of the clamp.
+
   Sub-functions:
+
 4. It should play victory music and blinking LEDs
+
   Sub-functions: 
   a) Verify whether all the boxes are placed one on top of other.
   b)
