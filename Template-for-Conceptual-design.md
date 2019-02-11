@@ -28,21 +28,23 @@
 
 1. Pick and place blocks one on top of another to build a tower.
 
-  Sub-functions: 
+Sub-functions: 
 
 2. It should give an indication when there is no object around and should sense if there's any obstacle around.
 
-  Sub-functions:
+Sub-functions:
 
 3.The bot should provide the user with the function of controlling the size of the clamp such that he can stop the contraction and expansion of the clamp.
 
-  Sub-functions:
+Sub-functions:
 
 4. It should play victory music and blinking LEDs
 
-  Sub-functions: 
-  a) Verify whether all the boxes are placed one on top of other.
-  b)
+Sub-functions: 
+
+a) Verify whether all the boxes are placed one on top of other.
+
+b)
 
                  
 
