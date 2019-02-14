@@ -58,6 +58,6 @@ b) Notify the user that he has won the game.
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 |Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
-|Remote Operation|Using Phone|Using Glove|Using PC|
+|Remote Operation|Using Phone|Using Glove|Using PC|Using Remote|
 |Open and Close Clamp|||||
 |End game notification|Music|Voice notification|Text Notification|Blinking LEDs|
