@@ -17,7 +17,7 @@
 |1. Cubes |1. Cubes placed one on top of other to build a tower. |
 |2. Power|2. |
 |3. Gesture|3. Movement of the bot|
-|4.|4.|
+
 
 
 
@@ -28,7 +28,7 @@
 
 1. Pick and place blocks one on top of another to build a tower.
 
-Sub-functions: 
+Sub-functions: Open 
 
 2. It should give an indication when there is no object around and should sense if there's any obstacle around.
 
