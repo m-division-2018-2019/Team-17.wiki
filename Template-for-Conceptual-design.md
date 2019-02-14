@@ -28,23 +28,24 @@
 
 1. Pick and place blocks one on top of another to build a tower.
 
-Sub-functions: Open 
+Sub-functions: Open the clamp--->Hold the object---> Pick it and place it.
 
-2. It should give an indication when there is no object around and should sense if there's any obstacle around.
 
-Sub-functions:
+2. User should be able to control it remotely.
+
+Sub-functions: The user should make gesture---> The bot receives the signal---> The bot makes the movement.
 
 3.The bot should provide the user with the function of controlling the size of the clamp such that he can stop the contraction and expansion of the clamp.
 
-Sub-functions:
+Sub-functions: Take input from user on whether he want to open or close the clamp---> Use gear mechanism to open or close the clamp.
 
-4. It should play victory music and blinking LEDs
+4. It should give an indication to the user that he has won the game.
 
 Sub-functions: 
 
 a) Verify whether all the boxes are placed one on top of other.
 
-b)
+b) Notify the user that he has won the game.
 
                  
 
@@ -56,7 +57,7 @@ b)
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-||||||
-||||||
-||||||
-||||||
+|Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
+|Remote Operation|Using Phone|Using Glove|Using PC|
+|Open and Close Clamp|||||
+|End game notification|Music|Voice notification|Text Notification|Blinking LEDs|
