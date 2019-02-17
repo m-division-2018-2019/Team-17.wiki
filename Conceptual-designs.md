@@ -5,7 +5,7 @@
 
 ***
 
-**Problem definition:** To design a bot controlled remotely by gestures which can pick and place blocks one on top of another to build a tower. It should be stable enough and respond as quickly as possible.The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately 4000/- to 6000/- rupees. It should be ready by 25th April,2019. The user should able to operate it by making hand gestures and should work like a crane. It should give an indication when there is no object around and should sense if there's any obstacle around. The bot should be able to record a gesture made by the user once and then run it repeatedly without the user having to make the same gesture again. The bot should provide the user with the function of controlling the size of the clamp such that he can stop the contraction and expansion of the clamp. It should notify the user if he wins
+**Problem definition:** Design a bot controlled remotely by gestures which can pick and place blocks one on top of another to build a tower. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately Rs.4000/- to 6000/-. It should be ready by 25th April,2019. The user should able to operate it by making hand gestures and should be able to bend, turn around and move forward. It should give an indication when there is no object around and should sense if there's any obstacle around. The bot should provide the user with the function of controlling the size of the gripper such that he can stop the contraction and expansion of the gripper. It should be able to give an indication to the user if he wins.
 
 
 ***
@@ -15,8 +15,9 @@
 |Inputs|Outputs|
 |------|-------|
 |1. Cubes |1. Cubes placed one on top of other to build a tower. |
-|2. Power|2. |
+|2. Power|2. Mechanical energy|
 |3. Gesture|3. Movement of the bot|
+
 
 
 
@@ -35,9 +36,9 @@ Sub-functions: Open the clamp--->Hold the object---> Pick it and place it.
 
 Sub-functions: The user should make gesture---> The bot receives the signal---> The bot makes the movement.
 
-3.The bot should provide the user with the function of controlling the size of the clamp such that he can stop the contraction and expansion of the clamp.
+3.The bot should provide the user with the function of controlling the size of the gripper. such that he can stop the contraction and expansion of the gripper.
 
-Sub-functions: Take input from user on whether he want to open or close the clamp---> Use gear mechanism to open or close the clamp.
+Sub-functions: Take input from user on whether he want to open or close the gripper.---> Use gear mechanism to open or close the gripper.
 
 4. It should give an indication to the user that he has won the game.
 
@@ -59,5 +60,5 @@ b) Notify the user that he has won the game.
 |--------|------|------|------|------|
 |Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
 |Remote Operation|Using Phone|Using Glove|Using PC|Using Remote|
-|Open and Close Clamp|||||
+|Opening and closing of the gripper|
 |End game notification|Music|Voice notification|Text Notification|Blinking LEDs|
