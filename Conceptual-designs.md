@@ -59,6 +59,6 @@ b) Notify the user that he has won the game.
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 |Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
-|Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove|Using PC|Using Remote|
+|Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using PC|Using and band on wrist that can sense the gesture which can be received by the bot|
 |Opening and closing of the gripper|
 |End game notification|Music|Voice notification|Text Notification|Blinking LEDs|
