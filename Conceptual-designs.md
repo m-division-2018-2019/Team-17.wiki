@@ -19,6 +19,7 @@
 |3. Gesture|3. Movement of the bot|
 
 
+![capture](https://user-images.githubusercontent.com/47137550/52965994-2d6d6600-33cc-11e9-8c38-11cfc658d689.PNG)
 
 
 
