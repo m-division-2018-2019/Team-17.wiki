@@ -51,6 +51,11 @@ Sub-functions:
 
 (c) The bot makes the movement based on the gestures made by the user.
 
+
+![capture1](https://user-images.githubusercontent.com/47137550/52966439-50e4e080-33cd-11e9-8f94-2876b0e8416e.PNG)
+
+
+
 3.The bot should provide the user with the function of controlling the size of the gripper such that he can stop the contraction and expansion of the gripper to hold the object or suck using vaccum or attract the object with a magnet.
 
 Sub-functions: 
