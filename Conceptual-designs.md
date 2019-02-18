@@ -28,17 +28,18 @@
 
 **Task 2.3:** List the functions of the system: 
 
-1. Pick and place blocks one on top of another to build a tower.
+1. Activating Machine
 
 Sub-functions: 
 
-(a) Open the gripper
+(a) Turn On
 
-(b) Hold the object
+(b) Receive Command
 
-(c) Pick the object 
+(c) Calibrate 
 
-(c) Place the object.
+![captur1e](https://user-images.githubusercontent.com/47137550/52966716-fac46d00-33cd-11e9-9be1-14885c51d70a.PNG)
+
 
 
 2. User should be able to control it remotely.
@@ -66,6 +67,9 @@ Sub-functions:
 
 (c) Hold the object
 
+![capture3](https://user-images.githubusercontent.com/47137550/52966831-4aa33400-33ce-11e9-9527-4acf6cd603a2.PNG)
+
+
 4. It should give an indication to the user that he has won the game.
 
 Sub-functions: 
@@ -74,7 +78,8 @@ Sub-functions:
 
 (b) Notify the user that he has won the game.
 
-                 
+![capture4](https://user-images.githubusercontent.com/47137550/52966906-7c1bff80-33ce-11e9-865e-ee9b187a6946.PNG)
+              
 
 
 
