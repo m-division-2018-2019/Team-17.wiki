@@ -48,9 +48,9 @@ Sub-functions:
 
 (b) The bot receives the signal
 
-(c) The bot makes the movement.
+(c) The bot makes the movement based on the gestures made by the user.
 
-3.The bot should provide the user with the function of controlling the size of the gripper such that he can stop the contraction and expansion of the gripper to hold the object or suck or attract the object.
+3.The bot should provide the user with the function of controlling the size of the gripper such that he can stop the contraction and expansion of the gripper to hold the object or suck using vaccum or attract the object with a magnet.
 
 Sub-functions: 
 
@@ -78,7 +78,9 @@ Sub-functions:
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-|Pick and Place|Using Gripper|Using Vacuum|Using Magnet|Using hook|
-|Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using a band on wrist that can sense the gesture which can be received by the bot|
-|Holding the object|Rack and pinion gripper mechanism|Spur gear mechanism|Angular gripper mechanism|Pneumatic gripper mechanism|
+|Picking and placing the object|Using Gripper|Using Vacuum|Using Magnet|Using hook|
+|Controller|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using a band on wrist that can sense the gesture which can be received by the bot|
+|Wireless device|HC-06 Bluetooth Module|RF-Module|Wifi|
+|Holding mechanism|Rack and pinion gripper mechanism|Spur gear mechanism|Angular gripper mechanism|Pneumatic gripper mechanism|
 |Notification|Victory Music|Voice notification|Text Notification|Blinking LEDs|
+
