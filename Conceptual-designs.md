@@ -29,23 +29,31 @@
 
 1. Pick and place blocks one on top of another to build a tower.
 
-Sub-functions: Open the gripper--->Hold the object---> Pick the object -----> place the object.
+Sub-functions: 
+(a) Open the gripper
+(b) Hold the object
+(c) Pick the object 
+(c) Place the object.
 
 
 2. User should be able to control it remotely.
 
-Sub-functions: The user should make gesture---> The bot receives the signal---> The bot makes the movement.
+Sub-functions: 
+(a) The user should make gesture
+(b) The bot receives the signal
+(c) The bot makes the movement.
 
 3.The bot should provide the user with the function of controlling the size of the gripper such that he can stop the contraction and expansion of the gripper to hold the object or suck or attract the object.
 
-Sub-functions: Take input from user on whether he want to open or close the gripper.---> The bot should contract, expand, suck or attract as per the input---->Hold the object
+Sub-functions: 
+(a) Take input from user on whether he want to open or close the gripper
+(b) The bot should contract, expand, suck or attract as per the input
+(c) Hold the object
 
 4. It should give an indication to the user that he has won the game.
 
 Sub-functions: 
-
 a) Verify whether all the boxes are placed one on top of other.
-
 b) Notify the user that he has won the game.
 
                  
