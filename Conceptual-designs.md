@@ -61,4 +61,4 @@ b) Notify the user that he has won the game.
 |Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
 |Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using a band on wrist that can sense the gesture which can be received by the bot|
 |Holding the object|Rack and pinion gripper mechanism|Spur gear mechanism|Angular gripper mechanism|Pneumatic gripper mechanism|
-|End game notification|Music|Voice notification|Text Notification|Blinking LEDs|
+|Notification|Victory Music|Voice notification|Text Notification|Blinking LEDs|
