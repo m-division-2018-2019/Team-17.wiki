@@ -5,7 +5,7 @@
 
 ***
 
-**Problem definition:** Design a bot controlled remotely by gestures which can pick and place blocks one on top of another to build a tower. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately Rs.4000/- to 6000/-. It should be ready by 25th April,2019. The user should able to operate it by making hand gestures and should be able to bend, turn around and move forward. It should give an indication when there is no object around and should sense if there's any obstacle around. The bot should provide the user with the function of controlling the size of the gripper such that he can stop the contraction and expansion of the gripper. It should be able to give an indication to the user if he wins.
+**Problem definition:** Design a bot controlled remotely by gestures which can pick and place blocks one on top of another to build a tower. It should be stable enough and respond as quickly as possible. The bot should be 1ft*1ft in length and breadth and height 1-3ft approximately. It should weigh less than 5 kg and should able to pick and place 3-4 objects of 20-25 grams in one minute. It should be able to sense the gestures made by the user upto a range of atleast 1-2 meters. It should cost approximately Rs.4000/- to 6000/-. It should be ready by 25th April,2019. The user should able to operate it by making hand gestures and should be able to bend, turn around and move forward. It should give an indication when there is no object around and should sense if there's any obstacle around.The bot should provide the user with the function of controlling the size of the gripper. such that he can stop the contraction and expansion of the gripper to hold the object or suck or attract the object.It should be able to give an indication to the user if he wins.
 
 
 ***
@@ -60,5 +60,5 @@ b) Notify the user that he has won the game.
 |--------|------|------|------|------|
 |Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
 |Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using a band on wrist that can sense the gesture which can be received by the bot|
-|Holding the object|
+|Holding the object|Rack and pinion gripper mechanism|Spur gear mechanism|Angular gripper mechanism|Pneumatic gripper mechanism|
 |End game notification|Music|Voice notification|Text Notification|Blinking LEDs|
