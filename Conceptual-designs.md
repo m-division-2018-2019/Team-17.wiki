@@ -15,7 +15,7 @@
 |Inputs|Outputs|
 |------|-------|
 |1. Cubes |1. Cubes placed one on top of other to build a tower. |
-|2. Power|2. Mechanical energy|
+|2. Electrical Power|2. Mechanical energy|
 |3. Gesture|3. Movement of the bot|
 
 
@@ -29,16 +29,16 @@
 
 1. Pick and place blocks one on top of another to build a tower.
 
-Sub-functions: Open the clamp--->Hold the object---> Pick it and place it.
+Sub-functions: Open the gripper--->Hold the object---> Pick the object -----> place the object.
 
 
 2. User should be able to control it remotely.
 
 Sub-functions: The user should make gesture---> The bot receives the signal---> The bot makes the movement.
 
-3.The bot should provide the user with the function of controlling the size of the gripper. such that he can stop the contraction and expansion of the gripper.
+3.The bot should provide the user with the function of controlling the size of the gripper such that he can stop the contraction and expansion of the gripper to hold the object or suck or attract the object.
 
-Sub-functions: Take input from user on whether he want to open or close the gripper.---> Use gear mechanism to open or close the gripper.
+Sub-functions: Take input from user on whether he want to open or close the gripper.---> The bot should contract, expand, suck or attract as per the input---->Hold the object
 
 4. It should give an indication to the user that he has won the game.
 
@@ -59,6 +59,6 @@ b) Notify the user that he has won the game.
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 |Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
-|Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using PC|Using and band on wrist that can sense the gesture which can be received by the bot|
-|Opening and closing of the gripper|
+|Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using a band on wrist that can sense the gesture which can be received by the bot|
+|Holding the object|
 |End game notification|Music|Voice notification|Text Notification|Blinking LEDs|
