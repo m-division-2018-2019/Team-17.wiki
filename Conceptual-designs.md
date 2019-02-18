@@ -78,7 +78,7 @@ Sub-functions:
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-|Pick and Place|Using clamp|Using Vacuum|Using Magnet|Using hook|
+|Pick and Place|Using Gripper|Using Vacuum|Using Magnet|Using hook|
 |Remote Operation|Using Phone with the help of HC-06 Bluetooth Module and application such as Androsensor|Using Glove that can send gesture signals to the bot|Using a band on wrist that can sense the gesture which can be received by the bot|
 |Holding the object|Rack and pinion gripper mechanism|Spur gear mechanism|Angular gripper mechanism|Pneumatic gripper mechanism|
 |Notification|Victory Music|Voice notification|Text Notification|Blinking LEDs|
