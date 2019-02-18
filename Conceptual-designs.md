@@ -85,6 +85,9 @@ Sub-functions:
 
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
 
+![captured](https://user-images.githubusercontent.com/47137550/52969168-6cec8000-33d5-11e9-8b4e-3e5acde1fb42.PNG)
+
+
 **Task 2.4:** Complete the morphological charts by exploring the alternative means of achieving the functions.
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
