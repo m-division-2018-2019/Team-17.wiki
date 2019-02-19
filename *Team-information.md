@@ -1,6 +1,6 @@
-Welcome to the Team-17 wiki!
+# **_Welcome to the Team-17 wiki!_**
 
-Team members:
+# **Team members:**
 
 1. Keerti Yagdir
    
