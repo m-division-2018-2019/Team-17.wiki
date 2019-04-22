@@ -1,0 +1,1 @@
+The need statement given to us was the 'Gesture controlled bot'. Accordingly we wanted our bot to pick and place the objects using gesture signals. We further thought of creating a game wherein the  
